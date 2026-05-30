@@ -1,0 +1,1 @@
+- src folder, to make RAG using modular programming

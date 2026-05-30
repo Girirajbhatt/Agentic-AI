@@ -1,0 +1,7 @@
+pageindex 
+openai 
+python-dotenv 
+langchain
+langchain-core
+langchain-community
+langchain-groq

@@ -1,0 +1,6 @@
+deepagents
+langchain
+langchain-groq
+ipykernel
+python-dotenv
+tavily-python
